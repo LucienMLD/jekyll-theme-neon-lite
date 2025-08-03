@@ -7,23 +7,23 @@ This is the **FREE LITE VERSION** of Jekyll Theme Neon. For the complete theme w
 ## ✨ Features (Lite Version)
 
 - 🌓 **Dark/Light Theme Switching** with system preference detection
-- 📱 **Fully Responsive** design with mobile-first approach
-- ♿ **Accessibility Ready** with semantic HTML and ARIA labels
-- 🚀 **Fast Loading** with optimized assets
-- 🔍 **SEO Optimized** with meta tags and structured data
-- 📝 **Blog Ready** with post layouts and pagination
+- 📱 **Responsive Design** using Foundation CSS framework
+- 🎨 **Clean Typography** with Google Fonts (Barlow + Oxanium)
+- 📝 **Basic Layouts** - default, page, and post templates
+- 🎯 **SASS-based** styling with CSS custom properties
+- ⚡ **Foundation Integration** with jQuery and RemixIcon
 
 ## 🚫 Limitations in Lite Version
 
 This lite version includes basic functionality only. The premium version includes:
 
-- ✅ Portfolio layouts and collections
-- ✅ Services/pricing pages
+- ✅ Portfolio and services collection layouts
 - ✅ Contact forms with validation
-- ✅ Advanced animations and effects
-- ✅ Social media integration
-- ✅ Analytics integration
-- ✅ Premium support & documentation
+- ✅ SEO meta includes (currently missing in lite)
+- ✅ Accessibility enhancements JavaScript
+- ✅ Card animations and premium components  
+- ✅ Social media and analytics integration
+- ✅ Complete documentation and support
 - ✅ Commercial use license
 
 [🛒 **Upgrade to Premium Version** - $39](https://gumroad.com/l/jekyll-theme-neon-premium)
@@ -132,22 +132,29 @@ body {
 ```
 jekyll-theme-neon-lite/
 ├── _layouts/
-│   ├── default.html
-│   ├── page.html
-│   └── post.html
+│   ├── default.html          # Base layout with Foundation grid
+│   ├── page.html             # Standard page layout  
+│   └── post.html             # Blog post layout
 ├── _includes/
-│   ├── head.html
-│   ├── header.html
-│   └── footer.html
+│   ├── head.html             # HTML head with fonts & CDN links
+│   ├── header.html           # Navigation with theme toggle
+│   └── footer.html           # Footer with attribution
 ├── _sass/
-│   ├── _variables.sass
-│   ├── _base.sass
-│   ├── _utilities.sass
-│   └── _titles.sass
-└── assets/
-    ├── css/main.scss
-    └── js/theme-switch.js
+│   ├── _variables.sass       # CSS custom properties for themes
+│   ├── _base.sass            # Base typography and layout
+│   ├── _utilities.sass       # Utility classes
+│   ├── _titles.sass          # Heading styles
+│   └── jekyll-theme-neon.scss # Main SASS entry
+├── assets/
+│   ├── css/main.scss         # CSS compilation entry
+│   ├── js/theme-switch.js    # Dark/light mode toggle
+│   └── images/
+│       ├── moon.svg          # Dark mode icon
+│       └── sun.svg           # Light mode icon
+└── _config.yml               # Basic theme configuration
 ```
+
+**⚠️ Note**: The lite version references some files not included (SEO meta includes, accessibility JS). These are premium-only features.
 
 ## 📋 Requirements
 

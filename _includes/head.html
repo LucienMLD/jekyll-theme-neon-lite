@@ -16,11 +16,11 @@
   </script>
   
   {%- comment -%}
-    SEO and Social Media Meta Tags
+    Basic SEO Meta Tags (Premium includes advanced SEO meta)
   {%- endcomment -%}
-  {%- include meta/seo.html -%}
-  {%- include meta/opengraph.html -%}
-  {%- include meta/twitter-cards.html -%}
+  <title>{% if page.title %}{{ page.title | escape }} | {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
   
   {%- comment -%}
     Font Preloading for Performance
@@ -57,7 +57,9 @@
           integrity="sha384-aIzMo8wrK01Ha4yHuRC7+ttQyih1mBL9y+g0q06AvY1ZYU+lQpYeOS340JDX0gPM"
           crossorigin="anonymous"></script>
   <script src="{{ '/assets/js/theme-switch.js' | relative_url }}"></script>
-  <script src="{{ '/assets/js/accessibility-enhancements.js' | relative_url }}"></script>
+  {%- comment -%}
+    accessibility-enhancements.js is premium-only
+  {%- endcomment -%}
   
   {%- comment -%}
     Custom hooks for additional head scripts
