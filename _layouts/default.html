@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+
+  {%- include head.html -%}
+
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="grid-container">
+
+      {%- include header.html -%}
+
+      <main id="main-content" class="page-content" role="main" aria-label="Content">
+        <div class="wrapper">
+          {{ content }}
+        </div>
+      </main>
+
+      {%- include footer.html -%}
+    </div>
+    <script>
+      $(document).foundation();
+    </script>
+    
+    {%- comment -%}
+      Enhanced card animations for collection pages
+    {%- endcomment -%}
+    <script src="{{ '/assets/js/card-animations.js' | relative_url }}"></script>
+    
+    {%- comment -%}
+      Custom hooks for additional body scripts
+      Configure in _config.yml under neon.hooks.body_end
+    {%- endcomment -%}
+    {%- if site.neon.hooks.body_end -%}
+      {%- for hook in site.neon.hooks.body_end -%}
+        {{ hook }}
+      {%- endfor -%}
+    {%- endif -%}
+    
+  </body>
+</html>

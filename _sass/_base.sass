@@ -1,0 +1,60 @@
+body, .top-bar
+  background-color: var(--background-color)
+  color: var(--font-color)
+  font-family: "Barlow", sans-serif
+  font-optical-sizing: auto
+  font-style: normal
+
+.top-bar-right
+  margin-left: 0.5rem
+
+body
+  height: 100%
+  margin: 0
+
+// Respect user's motion preferences
+@media (prefers-reduced-motion: reduce)
+  *
+    animation-duration: 0.01ms !important
+    animation-iteration-count: 1 !important
+    transition-duration: 0.01ms !important
+    scroll-behavior: auto !important
+
+// Smooth scrolling for modern browsers
+html
+  scroll-behavior: smooth
+
+.page-container
+  display: flex
+  flex-direction: column
+  min-height: 100vh
+
+h1
+  color: var(--font-blue)
+
+.dropdown.menu, .dropdown.menu a
+  background-color: var(--background-color)
+  color: var(--font-color)
+
+#theme-toggle
+  color: var(--font-color)
+  cursor: pointer
+  img
+    width: 1.5rem
+    height: 1.5rem
+
+.page-content
+  flex: 1
+
+.bold
+  font-weight: bold
+
+.display-contents
+  display: contents
+
+.margin-bottom-1
+  margin-bottom: 1rem
+
+.list-unstyled
+  list-style: none
+  padding-left: 0

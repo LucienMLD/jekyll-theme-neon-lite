@@ -1,0 +1,28 @@
+
+<footer class="wrapper margin-top-2" role="contentinfo">
+  <div class="grid-container">
+    <div class="cell large-8 large-offset-2">
+      <div class="grid-x grid-padding-x align-spaced">
+        <nav role="navigation" aria-label="Footer navigation">
+          <ul class="list-unstyled">
+          {% for link in site.data.footer-menu %}
+            <li>
+              <a href="{{ link.url | relative_url }}">{{ link.title | escape }}</a>
+            </li>
+          {% endfor %}
+          </ul>
+        </nav>
+        
+        <!-- Lite Version Notice -->
+        <div class="lite-version-notice">
+          <p>
+            <small>
+              ⚡ Powered by <a href="https://github.com/LucienMLD/jekyll-theme-neon-lite" target="_blank">Jekyll Theme Neon - Lite</a> by <a href="https://lucien-mollard.com" target="_blank">Lucien Mollard</a>
+              | <a href="https://gumroad.com/l/jekyll-theme-neon-premium" target="_blank" style="color: var(--color-accent);">🚀 Upgrade to Premium</a>
+            </small>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

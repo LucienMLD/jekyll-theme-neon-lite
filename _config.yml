@@ -1,0 +1,63 @@
+# Default configuration for jekyll-theme-neon
+
+# Theme settings
+title: Neon Portfolio
+email: your-email@example.com
+description: >-
+  A futuristic cyberpunk portfolio showcasing cutting-edge projects
+  and services with neon aesthetics and dark mode support.
+baseurl: ""
+url: ""
+
+# Social links
+github_username: yourusername
+
+# Collections - Perfect for cyberpunk/tech content:
+# - portfolio: showcase coding projects, apps, games, hacks
+# - services: development services, consulting, cybersecurity
+# - team: developers, hackers, designers, gamers
+# - testimonials: client reviews, user feedback
+# - products: software, apps, digital products, NFTs
+collections:
+  portfolio:
+    output: true
+    permalink: /:collection/:name
+    sort_by: date
+  services:
+    output: true
+    permalink: /:collection/:name
+
+# Build settings
+plugins:
+  - jekyll-feed
+
+# Asset optimization
+sass:
+  style: compressed
+
+# Theme specific defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+  - scope:
+      path: ""
+      type: "portfolio"
+    values:
+      layout: "item"
+  - scope:
+      path: ""
+      type: "services"
+    values:
+      layout: "item"

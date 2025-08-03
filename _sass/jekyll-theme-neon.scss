@@ -1,0 +1,12 @@
+// Jekyll Theme Neon - Main Entry Point (SCSS version)
+// This file imports all theme partials for easy inclusion in sites
+
+@use "variables";
+@use "base";
+@use "utilities";
+@use "accessibility";
+@use "titles";
+@use "cards";
+@use "forms";
+@use "home";
+@use "blog";
