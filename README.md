@@ -18,7 +18,6 @@ This is the **FREE LITE VERSION** of Jekyll Theme Neon. For the complete theme w
 This lite version includes basic functionality only. The premium version includes:
 
 - ✅ Portfolio and services collection layouts
-- ✅ Contact forms with validation
 - ✅ SEO meta includes (currently missing in lite)
 - ✅ Accessibility enhancements JavaScript
 - ✅ Card animations and premium components  
@@ -173,7 +172,6 @@ Get priority support with the premium version:
 - ✅ Email support within 24h
 - ✅ Installation assistance
 - ✅ Customization help
-- ✅ Video tutorials
 
 [🚀 **Upgrade to Premium** - $39](https://gumroad.com/l/jekyll-theme-neon-premium)
 
@@ -206,14 +204,12 @@ For commercial use, please purchase the [Premium License](https://gumroad.com/l/
 | Dark/Light theme | ✅ | ✅ |
 | Blog functionality | ✅ | ✅ |
 | Portfolio layouts | ❌ | ✅ |
-| Contact forms | ❌ | ✅ |
 | Advanced animations | ❌ | ✅ |
 | Social integration | ❌ | ✅ |
 | Analytics setup | ❌ | ✅ |
 | Commercial license | ❌ | ✅ |
 | Premium support | ❌ | ✅ |
 | Customization docs | ❌ | ✅ |
-| Video tutorials | ❌ | ✅ |
 
 **Premium Price: $39** (Regular License) | **$149** (Extended License)
 
